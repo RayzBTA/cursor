@@ -1,0 +1,21 @@
+name: build
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - name: Baixar Gradle 8.10
+        run: |
+          curl -sL https://services.gradle.org/distributions/gradle-8.10-bin.zip -o gradle.zip
+          unzip -q gradle.zip
+      - name: Build
+        run: ./gradle-8.10/bin/gradle build --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cursorswarm-jar
+          path: build/libs/*.jar
