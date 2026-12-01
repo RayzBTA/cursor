@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1, "id": "cursorswarm", "version": "${version}",
+  "name": "Cursor Swarm", "description": "Um enxame de cursores de mouse joga Minecraft por você: coleta, minera e crafta numa UI flutuante.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.example.cursorswarm.CursorSwarmMod"], "client": ["com.example.cursorswarm.CursorSwarmClient"] },
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "~1.21.1", "java": ">=21", "fabric-api": "*" }
+}

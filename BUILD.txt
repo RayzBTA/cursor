@@ -1,0 +1,2 @@
+Local: instale JDK 21 + Gradle 8.8+, rode "gradle build" nesta pasta; o jar fica em build/libs/ (use o que NÃO termina em -sources).
+GitHub: suba esta pasta num repositório; em Actions > build > artifact "cursorswarm-jar".
